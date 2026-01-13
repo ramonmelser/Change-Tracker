@@ -1,0 +1,12 @@
+{
+  "name": "Copy of DocTrack Pro: Word Tracked Changes Analyzer",
+  "description": "A sophisticated tool that extracts tracked changes (insertions and deletions) from Microsoft Word documents and uses Gemini to analyze the intent and impact of the edits.",
+  "libraries": [
+    "jszip",
+    "lucide-react",
+    "framer-motion",
+    "clsx",
+    "tailwind-merge"
+  ],
+  "requestFramePermissions": []
+}

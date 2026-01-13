@@ -1,0 +1,79 @@
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1" 
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+           xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0" 
+           xmlns:ov="http://schemas.microsoft.com/office/taskpaneappversionoverrides" 
+           xsi:type="TaskPaneApp">
+  <Id>6f212284-5f4b-4a5f-871d-5b306029373d</Id>
+  <Version>1.0.0.0</Version>
+  <ProviderName>DocTrack Pro</ProviderName>
+  <DefaultLocale>en-US</DefaultLocale>
+  <DisplayName DefaultValue="DocTrack Pro" />
+  <Description DefaultValue="Analyze tracked changes using Gemini AI." />
+  <IconUrl DefaultValue="https://localhost:3000/icon-32.png" />
+  <HighResolutionIconUrl DefaultValue="https://localhost:3000/icon-64.png" />
+  <SupportUrl DefaultValue="https://www.example.com/help" />
+  <AppDomains>
+    <AppDomain>https://www.example.com</AppDomain>
+  </AppDomains>
+  <Hosts>
+    <Host Name="Document" />
+  </Hosts>
+  <DefaultSettings>
+    <SourceLocation DefaultValue="~HOST_URL_HERE~" />
+  </DefaultSettings>
+  <Permissions>ReadWriteDocument</Permissions>
+  <VersionOverrides xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="VersionOverridesV1_0">
+    <Hosts>
+      <Host xsi:type="Document">
+        <DesktopFormFactor>
+          <GetStarted>
+            <Title DefaultValue="DocTrack Pro" />
+            <Description DefaultValue="Your AI assistant for tracking changes is ready." />
+            <LearnMoreUrl DefaultValue="https://www.example.com" />
+          </GetStarted>
+          <FunctionFile resid="Commands.Url" />
+          <ExtensionPoint xsi:type="PrimaryCommandSurface">
+            <OfficeTab id="TabHome">
+              <Group id="Group1">
+                <Label DefaultValue="DocTrack" />
+                <Control xsi:type="Button" id="TaskpaneButton">
+                  <Label DefaultValue="Analyze Changes" />
+                  <Supertip>
+                    <Title DefaultValue="Analyze Changes" />
+                    <Description DefaultValue="Opens the DocTrack Pro analysis pane." />
+                  </Supertip>
+                  <Icon>
+                    <bt:Image size="16" resid="Icon.16x16" />
+                    <bt:Image size="32" resid="Icon.32x32" />
+                    <bt:Image size="80" resid="Icon.80x80" />
+                  </Icon>
+                  <Action xsi:type="ShowTaskpane">
+                    <TaskpaneId>ButtonId1</TaskpaneId>
+                    <SourceLocation resid="Taskpane.Url" />
+                  </Action>
+                </Control>
+              </Group>
+            </OfficeTab>
+          </ExtensionPoint>
+        </DesktopFormFactor>
+      </Host>
+    </Hosts>
+    <Resources>
+      <bt:Images>
+        <bt:Image id="Icon.16x16" resid="Icon.16x16" />
+        <bt:Image id="Icon.32x32" resid="Icon.32x32" />
+        <bt:Image id="Icon.80x80" resid="Icon.80x80" />
+      </bt:Images>
+      <bt:Urls>
+        <bt:Url id="Commands.Url" DefaultValue="~HOST_URL_HERE~" />
+        <bt:Url id="Taskpane.Url" DefaultValue="~HOST_URL_HERE~" />
+      </bt:Urls>
+      <bt:ShortStrings>
+        <bt:String id="Group1.Label" DefaultValue="DocTrack" />
+        <bt:String id="TaskpaneButton.Label" DefaultValue="Analyze Changes" />
+      </bt:ShortStrings>
+    </Resources>
+  </VersionOverrides>
+</OfficeApp>
